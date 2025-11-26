@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">SecureShare</string>
+    <string name="title_pdf_locker">SecureShare</string>
+    <string name="btn_lock_pdf">Lock file</string>
+    <string name="btn_unlock_pdf">Unlock file</string>
+    <string name="btn_history">History</string>
+</resources>
